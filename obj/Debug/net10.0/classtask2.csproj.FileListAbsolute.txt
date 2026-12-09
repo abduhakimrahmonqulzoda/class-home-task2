@@ -1,0 +1,14 @@
+C:\Users\xbit\Desktop\C# course\classtask2\bin\Debug\net10.0\classtask2.exe
+C:\Users\xbit\Desktop\C# course\classtask2\bin\Debug\net10.0\classtask2.deps.json
+C:\Users\xbit\Desktop\C# course\classtask2\bin\Debug\net10.0\classtask2.runtimeconfig.json
+C:\Users\xbit\Desktop\C# course\classtask2\bin\Debug\net10.0\classtask2.dll
+C:\Users\xbit\Desktop\C# course\classtask2\bin\Debug\net10.0\classtask2.pdb
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\classtask2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\classtask2.AssemblyInfoInputs.cache
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\classtask2.AssemblyInfo.cs
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\classtask2.csproj.CoreCompileInputs.cache
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\classtask2.dll
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\refint\classtask2.dll
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\classtask2.pdb
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\classtask2.genruntimeconfig.cache
+C:\Users\xbit\Desktop\C# course\classtask2\obj\Debug\net10.0\ref\classtask2.dll
